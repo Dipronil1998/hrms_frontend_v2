@@ -1,0 +1,50 @@
+# EditorConfig helps developers define and maintain consistent
+# coding styles between different editors and IDEs
+# editorconfig.org
+
+root = true
+
+[*]
+indent_style = space
+indent_size = 2
+end_of_line = lf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Markdown files
+[*.md]
+trim_trailing_whitespace = false
+
+# JSON files
+[*.json]
+insert_final_newline = false
+
+# JavaScript and TypeScript files
+[*.{js,ts,jsx,tsx}]
+indent_size = 2
+
+# CSS, SCSS, and LESS files
+[*.{css,scss,less}]
+indent_size = 2
+
+# HTML files
+[*.html]
+indent_size = 2
+
+# YAML files
+[*.{yml,yaml}]
+indent_size = 2
+
+# Python files
+[*.py]
+indent_size = 4
+
+# Makefiles
+[Makefile]
+indent_style = tab
+
+# Go files
+[*.go]
+indent_style = tab
+indent_size = 4

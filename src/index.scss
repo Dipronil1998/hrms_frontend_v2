@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+      $primary-dark: #07143c;
+      $primary-main: #0A1D56;
+      $primary-light: #3b4a77;
+      $secondary-dark: #3550a9;
+      $secondary-main: #4c73f2;
+      $secondary-light: #6f8ff4;
+    
+
+[type='text']:focus, input:where(:not([type])):focus, [type='email']:focus, [type='url']:focus, [type='password']:focus, [type='number']:focus, [type='date']:focus, [type='datetime-local']:focus, [type='month']:focus, [type='search']:focus, [type='tel']:focus, [type='time']:focus, [type='week']:focus, [multiple]:focus, textarea:focus, select:focus {
+	outline: none;
+	outline: 0px !important;
+	outline-offset: 0px !important;
+	box-shadow: none !important;
+}
+*{outline: none; text-decoration: none;box-sizing: border-box;-webkit-text-size-adjust: 100%;text-size-adjust: none}
+*:hover{text-decoration: none;}
+html{height: 100%;width: 100%; padding: 0; margin: 0;scroll-behavior: smooth;}
+body {height: 100%; min-height: 100%;width: 100%; padding: 0; margin: 0;font-size: 16px;line-height: 1.5;font-family: 'Open Sans', sans-serif; background-color:#f1f5fa; overflow-y: auto;scroll-behavior: smooth;}
+input:-internal-autofill-selected {background-color: transparent!important;}
+a{text-decoration: none;cursor: pointer;}
+svg{width: 100%;height: 100%;}
+img{width: 100%;height: 100%; object-fit:contain}
+input::placeholder{font-size: 0.875rem; color: lighten($color: #000, $amount: 50%);}
+::-webkit-scrollbar {height: 0.1875rem; width: 0.1875rem;border-radius: 0.625rem;opacity: 0;
+	&-track {background: rgba(0,0,0,0);border-radius: 0.625rem;}
+	&-thumb {background: rgba(0,0,0,0);border-radius: 0.625rem;}
+	&-corner { background: transparent; }
+}
+:hover {
+  &::-webkit-scrollbar {
+    &-track {
+      background: rgba(0, 0, 0, 0.1);
+    }
+    &-thumb {
+      background: rgba(0, 0, 0, 0.3);
+    }
+  }
+}
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+.clear,
+[class^="clear-"],
+[class*=" clear-"] {
+  clear: both;
+  font-size: 0;
+  line-height: 0;
+}
+.clear {
+  &10 {
+    height: 0.625rem;
+  }
+  &20 {
+    height: 1.25rem;
+  }
+  &30 {
+    height: 1.875rem;
+  }
+  &40 {
+    height: 2.5rem;
+  }
+  &60 {
+    height: 3.75rem;
+  }
+}

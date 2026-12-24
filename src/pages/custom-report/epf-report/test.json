@@ -1,0 +1,176 @@
+{
+    "status": "success",
+    "data": {
+        "salary": [
+            {
+                "salary_id": 141,
+                "employee_code": "IBP01",
+                "employee_name": "Rohan Malhotra",
+                "month": 1,
+                "year": 2025,
+                "month_days": 31,
+                "payable_days": 31,
+                "ncp_days": 0,
+                "basic_salary": 20737.2,
+                "payable_basic_salary": 20737.2,
+                "allowance": [
+                    {
+                        "allowance_name": "HRA",
+                        "allowance_value": 633
+                    },
+                    {
+                        "allowance_name": "Others",
+                        "allowance_value": 11241.8
+                    }
+                ],
+                "ot_hour": 255,
+                "ot_rate": 133.89,
+                "ot_amount": 569.03,
+                "labour_welfare": 0,
+                "gross_salary": 33181.03,
+                "epf_wages": 15000,
+                "esi_wages": 0,
+                "epf_amount": 1800,
+                "esi_amount": 0,
+                "pTaxAmount": 150,
+                "tds": 0,
+                "loan_advance": 0,
+                "total_deduction": 1950,
+                "payable_salary": 31231,
+                "bonus_amount": 0,
+                "incentive_amount": 0,
+                "advance_amount": 0,
+                "canteen": 0,
+                "epf_arrear": 0,
+                "esic_arrear": 0,
+                "gross_arrear": 0,
+                "any_other_amt": 0,
+                "any_other_deduction": 0,
+                "CTC_salary": 32612,
+                "ee_epf_amount": 1950,
+                "ee_esi_amount": 0,
+                "employee_id": 664,
+                "org_id": 12,
+                "monthly_attendance_id": 2248,
+                "is_approve": true,
+                "remarks": null,
+                "employees": {
+                    "age": 36,
+                    "uan_no": "100372613508",
+                    "department": "HR",
+                    "designation": null,
+                    "salary_type": "salary",
+                    "employee_code": "IBP01",
+                    "employment_type": "full_time"
+                },
+                "attendance": {
+                    "present_days": 27
+                }
+            },
+            {
+                "salary_id": 142,
+                "employee_code": "IBP02",
+                "employee_name": "Pooja Choudhary",
+                "month": 1,
+                "year": 2025,
+                "month_days": 31,
+                "payable_days": 30,
+                "ncp_days": 0,
+                "basic_salary": 12000,
+                "payable_basic_salary": 11612.9,
+                "allowance": [
+                    {
+                        "allowance_name": "HRA",
+                        "allowance_value": 633
+                    },
+                    {
+                        "allowance_name": "Others",
+                        "allowance_value": 5540.04
+                    }
+                ],
+                "ot_hour": 0,
+                "ot_rate": 0,
+                "ot_amount": 0,
+                "labour_welfare": 0,
+                "gross_salary": 17785.95,
+                "epf_wages": 12633,
+                "esi_wages": 12633,
+                "epf_amount": 1516,
+                "esi_amount": 95,
+                "pTaxAmount": 130,
+                "tds": 0,
+                "loan_advance": 0,
+                "total_deduction": 1740.96,
+                "payable_salary": 16045,
+                "bonus_amount": 0,
+                "incentive_amount": 0,
+                "advance_amount": 0,
+                "canteen": 0,
+                "epf_arrear": 0,
+                "esic_arrear": 0,
+                "gross_arrear": 0,
+                "any_other_amt": 0,
+                "any_other_deduction": 0,
+                "CTC_salary": 18357.71,
+                "ee_epf_amount": 1642,
+                "ee_esi_amount": 411,
+                "employee_id": 665,
+                "org_id": 12,
+                "monthly_attendance_id": 2249,
+                "is_approve": true,
+                "remarks": null,
+                "employees": {
+                    "age": 27,
+                    "uan_no": "100372613508",
+                    "department": "HR",
+                    "designation": null,
+                    "salary_type": "salary",
+                    "employee_code": "IBP02",
+                    "employment_type": "probationary"
+                },
+                "attendance": {
+                    "present_days": 26
+                }
+            }
+        ],
+        "count": 2,
+        "pagesNumber": null,
+        "org_details": {
+            "organization_id": 12,
+            "org_name": "BrightPath Industries",
+            "email": "brightpathindustries@gmail.com",
+            "phone": "9854324555",
+            "landline": "03356665656",
+            "address": "Thiruthangal Road,",
+            "locality": "",
+            "city": "kolkata",
+            "state": "West Bengal",
+            "country": "india",
+            "pincode": "768768",
+            "logo": "e26a70e93374c158d228fc5c64809fb3.jpg",
+            "landmark": "",
+            "path": "https://cdn.nouee.com/assets/",
+            "epf_organization_status": "12%",
+            "epf_organization_master": [
+                1,
+                2
+            ]
+        },
+        "additional_details": {
+            "total_employee": 2,
+            "total_salaried_employees": 2,
+            "total_new_employees": 0,
+            "total_wages_employees": 0,
+            "total_left_employees": 0,
+            "total_on_leave_employee": 0,
+            "total_epf_member": 2,
+            "total_esi_member": 1,
+            "total_gross_wages": 50966.979999999996,
+            "total_epf_cover_gross_wages": 27633,
+            "total_epf_not_cover_gross_wages": 0,
+            "total_epf_contribution": 3316,
+            "total_eps_employeer_contribution": "2301.83",
+            "total_epf_employeer_contribution": 1290.46
+        }
+    }
+}
